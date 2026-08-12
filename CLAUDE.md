@@ -86,6 +86,30 @@ Screenshots of finished client sites are the raw material — feed them as
 
 ## Session Log
 
+### 2026-08-11 — Lily Pad: day/night twin designs + thelilypadboutique.com live
+- Fixed mobile header clipping on the twilight site (padding shorthand was
+  wiping .wrap's side padding) and got the real Facebook page URL from Joe
+  (facebook.com/61590443773906) — all 4 site links updated, verified live.
+- Pulled Jennifer's 9 public FB photos (shop is BRIGHT: pink walls, real
+  crystal chandelier) into gitignored refs/ — NOT published, permission
+  still pending. 4 rated site-worthy in refs/.../INDEX.md.
+- Joe's call: keep twilight AND build a light twin. Shipped "sunlit pond"
+  variant — cream/leaf-green/blush, drifting petals, armchair-on-lily-pad
+  hero (Gemini, --ref'd to her real photos) + SVG armchair brand mark.
+  Same copy, same honesty rules on both.
+- Day/Night toggle in both headers (sun/moon pill, icons-only <900px),
+  click-tested both directions. Day serves at root (Joe's pick), twilight
+  at /night/, old /light/ path redirects.
+- **thelilypadboutique.com is LIVE**: Joe purchased at Porkbun (his
+  account, his ask), Joe entered the DNS records by hand after the Porkbun
+  tab froze mid-automation (4 apex A records to GitHub + www CNAME, parking
+  records deleted, MX/SPF kept). CNAME file + gh api set the Pages domain,
+  HTTPS enforced, stale edge-cache 404 cleared with a rebuild. Both
+  versions still noindex — unapproved concept at a real business address.
+- Portfolio folio card repointed github.io -> thelilypadboutique.com/night/
+  (card art is the twilight shot). Open with Jennifer: tell her Joe holds
+  the domain for her, email .com confirm, photo permission, opening date.
+
 ### 2026-08-06 — The Lily Pad Boutique (spec #22, friend-of-Joe build)
 - Joe brought this one himself: friend **Jennifer Davis** is opening The
   Lily Pad Boutique (home decor + outdoor decor + baby clothing) at
