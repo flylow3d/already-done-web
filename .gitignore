@@ -1,3 +1,6 @@
 .env
 node_modules/
 *.prompt.txt
+
+# Client packet for Nolts — kept locally, not published
+Files for Nolts/

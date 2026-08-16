@@ -21,8 +21,14 @@ Business model (see `..\Website Business\` for private pricing docs):
 - Month-to-month, cancel anytime (service runs through the end of the paid
   month); client owns domain & content from day one, site source files free
   after six months of service (buyout quote before then)
-- Flagship spec build / proof: Nolt's Marketplace (repo `nolts-marketplace`,
-  live at https://flylow3d.github.io/nolts-marketplace/). NOT a client —
+- **Nolt's Marketplace is HIDDEN as of 2026-08-16 (Joe's call).** Repo
+  `nolts-marketplace` was switched to PRIVATE, which took its GitHub Pages
+  site offline (URL now 404s). Nothing was deleted — flip the repo back to
+  public to restore it. On this site the folio card is commented out (search
+  `HIDDEN 2026-08-16` in index.html) and the client packet under
+  `Files for Nolts/` is untracked + gitignored (local copies intact).
+- Flagship spec build / proof is now **Sandra D's Italian Garden** (repo
+  `sandra-ds-italian-garden`) — it holds the hero mockup slot. NOT a client —
   no business has signed yet; every portfolio site is an uncontacted or
   in-progress prospect until Joe says otherwise. Joe tracks signed clients
   here as they land.
