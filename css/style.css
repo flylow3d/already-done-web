@@ -307,3 +307,11 @@ footer.site {
 footer.site .row { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; align-items: center; }
 footer.site a { color: var(--muted); text-decoration: none; }
 footer.site a:hover { color: var(--green); }
+
+/* Who to contact */
+.people { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.2rem; max-width: 640px; margin: 2rem auto 0; }
+.person { background: #fffdf7; border: 1px solid var(--line); border-radius: 12px; padding: 1.4rem 1.2rem; text-align: center; }
+.person h3 { margin: 0; }
+.person p { margin: 0.5rem 0 0; }
+.person .role { margin-top: 0.15rem; font-weight: 700; color: #b3322b; }
+.person a { display: inline-block; padding: 0.2rem 0; font-weight: 700; overflow-wrap: anywhere; }
